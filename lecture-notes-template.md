@@ -4,7 +4,7 @@
 |---|---|
 | Session Date | *(e.g., 2026-07-19)* |
 | Group Code | ALX5-DAT3-S1 |
-| Session Code | Python - S001 |
+| Session Code | git - S001 |
 | Session Title | |
 | Note-taker | *(GitHub handle)* |
 
